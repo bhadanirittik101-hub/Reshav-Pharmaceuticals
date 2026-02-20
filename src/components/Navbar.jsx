@@ -35,7 +35,7 @@ const Navbar = () => {
                 <Link to="/" className="flex items-center gap-2">
                     <img
                         src="/images/logo.png"
-                        alt="Reshav Pharma Logo"
+                        alt="Reshav Pharmaceuticals Logo"
                         className={`h-16 w-auto object-contain transition-all duration-300 ${isScrolled ? 'brightness-0 invert' : ''}`}
                     />
                 </Link>
@@ -70,7 +70,9 @@ const Navbar = () => {
                         )
                     ))}
                     <a
-                        href="https://wa.me/911234567890"
+                        href="https://wa.me/919835843036?text=Hi,%20I%20wanted%20to%20enquire%20about%20wholesale%20prices%20and%20availability%20of%20your%20medicines.%20Could%20you%20please%20share%20the%20details?%20Thanks!"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className={`px-6 py-2.5 rounded-full font-bold transition-all duration-200 flex items-center gap-2 shadow-lg ${isScrolled
                             ? 'bg-white text-primary hover:bg-white/90 shadow-white/10'
                             : 'bg-primary text-white hover:bg-primary-dark shadow-primary/20'}`}
@@ -122,7 +124,9 @@ const Navbar = () => {
                                 )
                             ))}
                             <a
-                                href="https://wa.me/911234567890"
+                                href="https://wa.me/919835843036?text=Hi,%20I%20wanted%20to%20enquire%20about%20wholesale%20prices%20and%20availability%20of%20your%20medicines.%20Could%20you%20please%20share%20the%20details?%20Thanks!"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="bg-primary text-white px-6 py-3 rounded-xl font-bold text-center flex items-center justify-center gap-2"
                             >
                                 <MessageCircle size={20} />

@@ -4,8 +4,10 @@ import { motion } from 'framer-motion';
 const BrandsMarquee = () => {
     // Placeholder brand names
     const brands = [
-        "Cipla", "Sun Pharma", "Dr. Reddy's", "Lupin", "Alkem",
-        "Torrent", "Zydus", "Mankind", "Abbott", "Glenmark"
+        "MACLEODS", "MANKIND", "OMNI", "H&H", "LAPRISTINE", "SHIELD",
+        "FOURTS", "BIOMICRON", "AUROB INDO", "BINTON", "REGALIZ SUNRISE",
+        "SEAGULL", "AKUMENTIS", "DWD", "CANIXA", "GALDERMA", "HBC",
+        "DELCURE", "LM", "GENKOMAX", "AUSTRA", "NOVAKIND", "MORPEN"
     ];
 
     const duplicatedBrands = [...brands, ...brands];

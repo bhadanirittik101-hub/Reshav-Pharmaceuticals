@@ -41,7 +41,7 @@ const CompanyOverview = () => (
                     </h2>
                     <div className="space-y-6 text-lg text-slate-600 leading-relaxed">
                         <p>
-                            With over 15 years of excellence in the pharmaceutical industry, Reshav Pharma stands as a cornerstone of reliable B2B distribution in the region. We specialize in bridging the gap between world-class manufacturers and local healthcare providers.
+                            With over 15 years of excellence in the pharmaceutical industry, Reshav Pharmaceuticals stands as a cornerstone of reliable B2B distribution in the region. We specialize in bridging the gap between world-class manufacturers and local healthcare providers.
                         </p>
                         <p>
                             Our primary focus is serving retail pharmacies, hospitals, and specialized clinics with a dedicated commitment to delivering genuine, fast-moving, and life-saving medicines. We understand that behind every order is a patient in need, which is why we never compromise on quality or speed.
@@ -128,14 +128,14 @@ const ComplianceSection = () => (
                         <div className="p-3 bg-primary/5 text-primary rounded-xl"><PackageCheck /></div>
                         <div>
                             <p className="text-xs uppercase tracking-widest text-slate-400 font-bold mb-1">Drug License No.</p>
-                            <p className="text-lg font-mono font-bold text-primary uppercase">DL-20/21/XXXXXX</p>
+                            <p className="text-lg font-mono font-bold text-primary uppercase">163927/163</p>
                         </div>
                     </div>
                     <div className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4">
                         <div className="p-3 bg-primary/5 text-primary rounded-xl"><Factory /></div>
                         <div>
                             <p className="text-xs uppercase tracking-widest text-slate-400 font-bold mb-1">GST Registration</p>
-                            <p className="text-lg font-mono font-bold text-primary uppercase">10XXXXXXXXXXXXZ1</p>
+                            <p className="text-lg font-mono font-bold text-primary uppercase">10AMLPB0684L1Z8</p>
                         </div>
                     </div>
                 </div>
@@ -268,8 +268,13 @@ const AboutPage = () => {
                         Partner with a Reliable Pharmaceutical Wholesaler
                     </h2>
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                        <a href="tel:+911234567890" className="px-10 py-4 bg-white text-accent font-bold rounded-xl shadow-xl hover:bg-slate-50 transition-all">Contact Us</a>
-                        <a href="https://wa.me/911234567890" className="px-10 py-4 bg-primary text-white font-bold rounded-xl shadow-xl hover:bg-primary-dark transition-all">WhatsApp</a>
+                        <a href="tel:+919835843036" className="px-10 py-4 bg-white text-accent font-bold rounded-xl shadow-xl hover:bg-slate-50 transition-all">Contact Us</a>
+                        <a
+                            href="https://wa.me/919835843036?text=Hi,%20I%20wanted%20to%20enquire%20about%20wholesale%20prices%20and%20availability%20of%20your%20medicines.%20Could%20you%20please%20share%20the%20details?%20Thanks!"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-10 py-4 bg-primary text-white font-bold rounded-xl shadow-xl hover:bg-primary-dark transition-all"
+                        >WhatsApp</a>
                     </div>
                 </div>
             </section>

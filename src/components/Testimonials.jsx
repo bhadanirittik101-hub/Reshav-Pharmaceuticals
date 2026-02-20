@@ -5,7 +5,7 @@ import { Quote } from 'lucide-react';
 const Testimonials = () => {
     const testimonials = [
         {
-            text: "Reshav Pharma has been our primary supplier for 5 years. Their reliability in delivering genuine medicines on time is unmatched in the region.",
+            text: "Reshav Pharmaceuticals has been our primary supplier for 5 years. Their reliability in delivering genuine medicines on time is unmatched in the region.",
             name: "MediCare Pharmacy",
             location: "Patna"
         },

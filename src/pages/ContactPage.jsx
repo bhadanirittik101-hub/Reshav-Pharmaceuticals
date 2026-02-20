@@ -31,8 +31,8 @@ const QuickContactStrata = () => {
         {
             icon: <Phone className="w-8 h-8" />,
             title: "Call Us",
-            value: "+91 12345 67890",
-            href: "tel:+911234567890",
+            value: "+91 9835843036",
+            href: "tel:+919835843036",
             note: "Mon–Sat | 9 AM – 8 PM",
             color: "text-primary",
             bg: "bg-primary/5"
@@ -41,7 +41,7 @@ const QuickContactStrata = () => {
             icon: <MessageCircle className="w-8 h-8" />,
             title: "WhatsApp",
             value: "Chat with Us",
-            href: "https://wa.me/911234567890?text=Hello,%20I%20would%20like%20to%20inquire%20about%20medicine%20availability.",
+            href: "https://wa.me/919835843036?text=Hi,%20I%20wanted%20to%20enquire%20about%20wholesale%20prices%20and%20availability%20of%20your%20medicines.%20Could%20you%20please%20share%20the%20details?%20Thanks!",
             btnText: "Chat Now",
             color: "text-green-600",
             bg: "bg-green-50"
@@ -49,8 +49,8 @@ const QuickContactStrata = () => {
         {
             icon: <Mail className="w-8 h-8" />,
             title: "Email Us",
-            value: "contact@reshavpharma.com",
-            href: "mailto:contact@reshavpharma.com",
+            value: "Reshavpharmaceuticals@gmail.com",
+            href: "mailto:Reshavpharmaceuticals@gmail.com",
             color: "text-accent",
             bg: "bg-accent/5"
         }
@@ -199,11 +199,11 @@ const LocationSection = () => (
                             <div>
                                 <h4 className="font-bold text-primary mb-2">Address</h4>
                                 <p className="text-slate-600 leading-relaxed">
-                                    123 Pharmaceutical Hub, <br />
-                                    Medical Plaza, Sector 45, <br />
-                                    Gaya, Bihar - 823001
+                                    Reshav Pharmaceuticals, <br />
+                                    Khairat Ahamd Road Near Azad Park, <br />
+                                    Pani Tanki Gaya, Bihar - 823001
                                 </p>
-                                <p className="mt-2 text-sm text-accent font-medium italic">Landmark: Near City General Hospital</p>
+                                <p className="mt-2 text-sm text-accent font-medium italic">Landmark: Near Azad Park</p>
                             </div>
                         </div>
 
@@ -221,8 +221,8 @@ const LocationSection = () => (
 
                         <div className="pt-6 border-t border-slate-50 space-y-2">
                             <p className="text-xs text-slate-400 uppercase tracking-widest font-bold">Registration Details</p>
-                            <p className="text-sm font-mono text-slate-500">DL: DL-20/21/XXXXXX</p>
-                            <p className="text-sm font-mono text-slate-500">GST: 10XXXXXXXXXXXXZ1</p>
+                            <p className="text-sm font-mono text-slate-500">DL: 163927/163</p>
+                            <p className="text-sm font-mono text-slate-500">GST: 10AMLPB0684L1Z8</p>
                         </div>
                     </div>
                 </motion.div>
@@ -235,7 +235,7 @@ const LocationSection = () => (
                 >
                     {/* Embedded Google Map Placeholder - Using a real iframe with a generic location */}
                     <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57774.22384742442!2d84.97022216!3d24.7946979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f32997193c76a5%3A0x86701890f84a868a!2sGaya%2C%20Bihar!5e0!3m2!1sen!2sin!4v1710520000000!5m2!1sen!2sin"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.8737492568334!2d85.00586127514993!3d24.79977627796893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f32a167abe9bf1%3A0xe0be21c529a8a424!2sReshav%20Pharmaceutical!5e0!3m2!1sen!2sin!4v1771608351821!5m2!1sen!2sin"
                         width="100%"
                         height="100%"
                         style={{ border: 0 }}
@@ -293,14 +293,16 @@ const FinalCTAStrip = () => (
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4 w-full lg:w-auto">
                     <a
-                        href="tel:+911234567890"
+                        href="tel:+919835843036"
                         className="px-10 py-5 bg-white text-accent font-bold rounded-2xl shadow-xl hover:bg-slate-50 transition-all text-center text-lg flex items-center justify-center gap-3"
                     >
                         <Phone size={24} />
                         Call Now
                     </a>
                     <a
-                        href="https://wa.me/911234567890"
+                        href="https://wa.me/919835843036?text=Hi,%20I%20wanted%20to%20enquire%20about%20wholesale%20prices%20and%20availability%20of%20your%20medicines.%20Could%20you%20please%20share%20the%20details?%20Thanks!"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="px-10 py-5 bg-primary text-white font-bold rounded-2xl shadow-xl hover:bg-primary-dark transition-all text-center text-lg flex items-center justify-center gap-3"
                     >
                         <MessageCircle size={24} />

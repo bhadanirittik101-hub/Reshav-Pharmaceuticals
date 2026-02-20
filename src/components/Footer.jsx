@@ -10,7 +10,7 @@ const Footer = () => {
                         <div className="flex items-center gap-3 mb-6">
                             <img
                                 src="/images/logo.png"
-                                alt="Reshav Pharma Logo"
+                                alt="Reshav Pharmaceuticals Logo"
                                 className="h-20 w-auto object-contain brightness-0 invert"
                             />
                         </div>
@@ -38,15 +38,15 @@ const Footer = () => {
                             </li>
                             <li className="flex items-center gap-3 text-slate-400">
                                 <Phone size={20} className="text-accent shrink-0" />
-                                <span>+91 1234567890</span>
+                                <span>+91 9835843036</span>
                             </li>
                             <li className="flex items-center gap-3 text-slate-400">
                                 <MessageCircle size={20} className="text-accent shrink-0" />
-                                <span>+91 1234567890</span>
+                                <span>+91 9835843036</span>
                             </li>
                             <li className="flex items-center gap-3 text-slate-400">
                                 <Mail size={20} className="text-accent shrink-0" />
-                                <span>info@reshavpharma.com</span>
+                                <span>Reshavpharmaceuticals@gmail.com</span>
                             </li>
                         </ul>
                     </div>

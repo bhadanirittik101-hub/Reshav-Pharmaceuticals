@@ -17,7 +17,7 @@ const WhyChooseUs = () => {
                 <div className="flex flex-col md:flex-row items-center gap-16">
                     <div className="md:w-1/2">
                         <h2 className="text-3xl md:text-5xl font-display font-bold text-primary mb-6 leading-tight">
-                            Why Partner With <span className="text-accent">Reshav Pharma?</span>
+                            Why Partner With <span className="text-accent">Reshav Pharmaceuticals?</span>
                         </h2>
                         <p className="text-lg text-slate-600 mb-10 leading-relaxed">
                             We understand the critical nature of pharmaceutical supply. Our operations are designed to ensure safety, reliability, and speed for every order.
